@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="22" passed="22" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-06T14:28:21 IST" name="Suite" finished-at="2025-08-06T14:29:23 IST" duration-ms="62273">
+    <groups>
+    </groups>
+    <test started-at="2025-08-06T14:28:21 IST" name="chromeTest" finished-at="2025-08-06T14:29:23 IST" duration-ms="61887">
+      <class name="NewTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:NewTest@2362f559]" started-at="2025-08-06T14:28:21 IST" name="setup" finished-at="2025-08-06T14:28:32 IST" duration-ms="10769" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="handleErrorPage()[pri:0, instance:NewTest@2362f559]" started-at="2025-08-06T14:28:32 IST" name="handleErrorPage" finished-at="2025-08-06T14:28:36 IST" duration-ms="4443" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- handleErrorPage -->
+        <test-method is-config="true" signature="popUpHandling()[pri:0, instance:NewTest@2362f559]" started-at="2025-08-06T14:28:36 IST" name="popUpHandling" finished-at="2025-08-06T14:28:37 IST" duration-ms="1084" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- popUpHandling -->
+        <test-method signature="checkLogo()[pri:0, instance:NewTest@2362f559]" started-at="2025-08-06T14:28:37 IST" name="checkLogo" finished-at="2025-08-06T14:28:38 IST" duration-ms="148" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkLogo -->
+        <test-method is-config="true" signature="handleErrorPage()[pri:0, instance:NewTest@2362f559]" started-at="2025-08-06T14:28:38 IST" name="handleErrorPage" finished-at="2025-08-06T14:28:39 IST" duration-ms="1045" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- handleErrorPage -->
+        <test-method is-config="true" signature="popUpHandling()[pri:0, instance:NewTest@2362f559]" started-at="2025-08-06T14:28:39 IST" name="popUpHandling" finished-at="2025-08-06T14:28:40 IST" duration-ms="1103" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- popUpHandling -->
+        <test-method signature="urlValidation()[pri:1, instance:NewTest@2362f559]" started-at="2025-08-06T14:28:40 IST" name="urlValidation" finished-at="2025-08-06T14:28:40 IST" duration-ms="38" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- urlValidation -->
+        <test-method is-config="true" signature="handleErrorPage()[pri:0, instance:NewTest@2362f559]" started-at="2025-08-06T14:28:40 IST" name="handleErrorPage" finished-at="2025-08-06T14:28:41 IST" duration-ms="1067" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- handleErrorPage -->
+        <test-method is-config="true" signature="popUpHandling()[pri:0, instance:NewTest@2362f559]" started-at="2025-08-06T14:28:41 IST" name="popUpHandling" finished-at="2025-08-06T14:28:42 IST" duration-ms="1071" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- popUpHandling -->
+        <test-method signature="checkInputFeild()[pri:2, instance:NewTest@2362f559]" started-at="2025-08-06T14:28:42 IST" name="checkInputFeild" finished-at="2025-08-06T14:28:42 IST" duration-ms="52" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkInputFeild -->
+        <test-method is-config="true" signature="handleErrorPage()[pri:0, instance:NewTest@2362f559]" started-at="2025-08-06T14:28:42 IST" name="handleErrorPage" finished-at="2025-08-06T14:28:43 IST" duration-ms="1069" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- handleErrorPage -->
+        <test-method is-config="true" signature="popUpHandling()[pri:0, instance:NewTest@2362f559]" started-at="2025-08-06T14:28:43 IST" name="popUpHandling" finished-at="2025-08-06T14:28:44 IST" duration-ms="1122" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- popUpHandling -->
+        <test-method signature="search()[pri:3, instance:NewTest@2362f559]" started-at="2025-08-06T14:28:44 IST" name="search" finished-at="2025-08-06T14:28:45 IST" depends-on-methods="NewTest.checkInputFeild" duration-ms="522" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- search -->
+        <test-method is-config="true" signature="handleErrorPage()[pri:0, instance:NewTest@2362f559]" started-at="2025-08-06T14:28:45 IST" name="handleErrorPage" finished-at="2025-08-06T14:28:46 IST" duration-ms="1112" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- handleErrorPage -->
+        <test-method is-config="true" signature="popUpHandling()[pri:0, instance:NewTest@2362f559]" started-at="2025-08-06T14:28:46 IST" name="popUpHandling" finished-at="2025-08-06T14:28:47 IST" duration-ms="1061" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- popUpHandling -->
+        <test-method signature="check_selectSuggestions(java.lang.String)[pri:4, instance:NewTest@2362f559]" started-at="2025-08-06T14:28:47 IST" name="check_selectSuggestions" finished-at="2025-08-06T14:28:51 IST" depends-on-methods="NewTest.search" duration-ms="3794" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- check_selectSuggestions -->
+        <test-method is-config="true" signature="handleErrorPage()[pri:0, instance:NewTest@2362f559]" started-at="2025-08-06T14:28:51 IST" name="handleErrorPage" finished-at="2025-08-06T14:28:52 IST" duration-ms="1061" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- handleErrorPage -->
+        <test-method is-config="true" signature="popUpHandling()[pri:0, instance:NewTest@2362f559]" started-at="2025-08-06T14:28:52 IST" name="popUpHandling" finished-at="2025-08-06T14:28:53 IST" duration-ms="1070" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- popUpHandling -->
+        <test-method signature="verifyResult1()[pri:5, instance:NewTest@2362f559]" started-at="2025-08-06T14:28:53 IST" name="verifyResult1" finished-at="2025-08-06T14:28:54 IST" duration-ms="1023" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyResult1 -->
+        <test-method is-config="true" signature="handleErrorPage()[pri:0, instance:NewTest@2362f559]" started-at="2025-08-06T14:28:54 IST" name="handleErrorPage" finished-at="2025-08-06T14:28:55 IST" duration-ms="1028" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- handleErrorPage -->
+        <test-method is-config="true" signature="popUpHandling()[pri:0, instance:NewTest@2362f559]" started-at="2025-08-06T14:28:55 IST" name="popUpHandling" finished-at="2025-08-06T14:28:56 IST" duration-ms="1027" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- popUpHandling -->
+        <test-method signature="setMaxPrice()[pri:6, instance:NewTest@2362f559]" started-at="2025-08-06T14:28:56 IST" name="setMaxPrice" finished-at="2025-08-06T14:28:57 IST" depends-on-methods="NewTest.verifyResult1" duration-ms="551" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setMaxPrice -->
+        <test-method is-config="true" signature="handleErrorPage()[pri:0, instance:NewTest@2362f559]" started-at="2025-08-06T14:28:57 IST" name="handleErrorPage" finished-at="2025-08-06T14:28:58 IST" duration-ms="1026" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- handleErrorPage -->
+        <test-method is-config="true" signature="popUpHandling()[pri:0, instance:NewTest@2362f559]" started-at="2025-08-06T14:28:58 IST" name="popUpHandling" finished-at="2025-08-06T14:28:59 IST" duration-ms="1076" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- popUpHandling -->
+        <test-method signature="selectOperatingSystem()[pri:7, instance:NewTest@2362f559]" started-at="2025-08-06T14:28:59 IST" name="selectOperatingSystem" finished-at="2025-08-06T14:29:04 IST" depends-on-methods="NewTest.verifyResult1" duration-ms="5463" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectOperatingSystem -->
+        <test-method is-config="true" signature="handleErrorPage()[pri:0, instance:NewTest@2362f559]" started-at="2025-08-06T14:29:04 IST" name="handleErrorPage" finished-at="2025-08-06T14:29:05 IST" duration-ms="1045" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- handleErrorPage -->
+        <test-method is-config="true" signature="popUpHandling()[pri:0, instance:NewTest@2362f559]" started-at="2025-08-06T14:29:05 IST" name="popUpHandling" finished-at="2025-08-06T14:29:06 IST" duration-ms="1038" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- popUpHandling -->
+        <test-method signature="selectNewestFirst()[pri:8, instance:NewTest@2362f559]" started-at="2025-08-06T14:29:06 IST" name="selectNewestFirst" finished-at="2025-08-06T14:29:08 IST" depends-on-methods="NewTest.verifyResult1" duration-ms="1683" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectNewestFirst -->
+        <test-method is-config="true" signature="handleErrorPage()[pri:0, instance:NewTest@2362f559]" started-at="2025-08-06T14:29:08 IST" name="handleErrorPage" finished-at="2025-08-06T14:29:09 IST" duration-ms="1052" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- handleErrorPage -->
+        <test-method is-config="true" signature="popUpHandling()[pri:0, instance:NewTest@2362f559]" started-at="2025-08-06T14:29:09 IST" name="popUpHandling" finished-at="2025-08-06T14:29:10 IST" duration-ms="1066" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- popUpHandling -->
+        <test-method signature="checkFirstMobile()[pri:9, instance:NewTest@2362f559]" started-at="2025-08-06T14:29:10 IST" name="checkFirstMobile" finished-at="2025-08-06T14:29:10 IST" depends-on-methods="NewTest.verifyResult1" duration-ms="88" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkFirstMobile -->
+        <test-method is-config="true" signature="handleErrorPage()[pri:0, instance:NewTest@2362f559]" started-at="2025-08-06T14:29:10 IST" name="handleErrorPage" finished-at="2025-08-06T14:29:11 IST" duration-ms="1053" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- handleErrorPage -->
+        <test-method is-config="true" signature="popUpHandling()[pri:0, instance:NewTest@2362f559]" started-at="2025-08-06T14:29:11 IST" name="popUpHandling" finished-at="2025-08-06T14:29:12 IST" duration-ms="1084" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- popUpHandling -->
+        <test-method signature="fetchingResult(java.lang.String)[pri:10, instance:NewTest@2362f559]" started-at="2025-08-06T14:29:12 IST" name="fetchingResult" finished-at="2025-08-06T14:29:16 IST" depends-on-methods="NewTest.verifyResult1" duration-ms="4097" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fetchingResult -->
+        <test-method is-config="true" signature="close()[pri:0, instance:NewTest@2362f559]" started-at="2025-08-06T14:29:16 IST" name="close" finished-at="2025-08-06T14:29:23 IST" duration-ms="6532" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- NewTest -->
+    </test> <!-- chromeTest -->
+    <test started-at="2025-08-06T14:28:21 IST" name="EdgeTest" finished-at="2025-08-06T14:29:23 IST" duration-ms="62273">
+      <class name="NewTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:NewTest@5c90e579]" started-at="2025-08-06T14:28:21 IST" name="setup" finished-at="2025-08-06T14:28:32 IST" duration-ms="11379" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="handleErrorPage()[pri:0, instance:NewTest@5c90e579]" started-at="2025-08-06T14:28:33 IST" name="handleErrorPage" finished-at="2025-08-06T14:28:37 IST" duration-ms="4456" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- handleErrorPage -->
+        <test-method is-config="true" signature="popUpHandling()[pri:0, instance:NewTest@5c90e579]" started-at="2025-08-06T14:28:37 IST" name="popUpHandling" finished-at="2025-08-06T14:28:38 IST" duration-ms="1049" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- popUpHandling -->
+        <test-method signature="checkLogo()[pri:0, instance:NewTest@5c90e579]" started-at="2025-08-06T14:28:38 IST" name="checkLogo" finished-at="2025-08-06T14:28:38 IST" duration-ms="102" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkLogo -->
+        <test-method is-config="true" signature="handleErrorPage()[pri:0, instance:NewTest@5c90e579]" started-at="2025-08-06T14:28:38 IST" name="handleErrorPage" finished-at="2025-08-06T14:28:39 IST" duration-ms="1059" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- handleErrorPage -->
+        <test-method is-config="true" signature="popUpHandling()[pri:0, instance:NewTest@5c90e579]" started-at="2025-08-06T14:28:39 IST" name="popUpHandling" finished-at="2025-08-06T14:28:40 IST" duration-ms="1092" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- popUpHandling -->
+        <test-method signature="urlValidation()[pri:1, instance:NewTest@5c90e579]" started-at="2025-08-06T14:28:40 IST" name="urlValidation" finished-at="2025-08-06T14:28:40 IST" duration-ms="31" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- urlValidation -->
+        <test-method is-config="true" signature="handleErrorPage()[pri:0, instance:NewTest@5c90e579]" started-at="2025-08-06T14:28:40 IST" name="handleErrorPage" finished-at="2025-08-06T14:28:41 IST" duration-ms="1099" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- handleErrorPage -->
+        <test-method is-config="true" signature="popUpHandling()[pri:0, instance:NewTest@5c90e579]" started-at="2025-08-06T14:28:41 IST" name="popUpHandling" finished-at="2025-08-06T14:28:43 IST" duration-ms="1092" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- popUpHandling -->
+        <test-method signature="checkInputFeild()[pri:2, instance:NewTest@5c90e579]" started-at="2025-08-06T14:28:43 IST" name="checkInputFeild" finished-at="2025-08-06T14:28:43 IST" duration-ms="47" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkInputFeild -->
+        <test-method is-config="true" signature="handleErrorPage()[pri:0, instance:NewTest@5c90e579]" started-at="2025-08-06T14:28:43 IST" name="handleErrorPage" finished-at="2025-08-06T14:28:44 IST" duration-ms="1075" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- handleErrorPage -->
+        <test-method is-config="true" signature="popUpHandling()[pri:0, instance:NewTest@5c90e579]" started-at="2025-08-06T14:28:44 IST" name="popUpHandling" finished-at="2025-08-06T14:28:45 IST" duration-ms="1057" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- popUpHandling -->
+        <test-method signature="search()[pri:3, instance:NewTest@5c90e579]" started-at="2025-08-06T14:28:45 IST" name="search" finished-at="2025-08-06T14:28:45 IST" depends-on-methods="NewTest.checkInputFeild" duration-ms="348" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- search -->
+        <test-method is-config="true" signature="handleErrorPage()[pri:0, instance:NewTest@5c90e579]" started-at="2025-08-06T14:28:45 IST" name="handleErrorPage" finished-at="2025-08-06T14:28:46 IST" duration-ms="1059" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- handleErrorPage -->
+        <test-method is-config="true" signature="popUpHandling()[pri:0, instance:NewTest@5c90e579]" started-at="2025-08-06T14:28:46 IST" name="popUpHandling" finished-at="2025-08-06T14:28:47 IST" duration-ms="1064" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- popUpHandling -->
+        <test-method signature="check_selectSuggestions(java.lang.String)[pri:4, instance:NewTest@5c90e579]" started-at="2025-08-06T14:28:47 IST" name="check_selectSuggestions" finished-at="2025-08-06T14:28:52 IST" depends-on-methods="NewTest.search" duration-ms="4488" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- check_selectSuggestions -->
+        <test-method is-config="true" signature="handleErrorPage()[pri:0, instance:NewTest@5c90e579]" started-at="2025-08-06T14:28:52 IST" name="handleErrorPage" finished-at="2025-08-06T14:28:53 IST" duration-ms="1054" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- handleErrorPage -->
+        <test-method is-config="true" signature="popUpHandling()[pri:0, instance:NewTest@5c90e579]" started-at="2025-08-06T14:28:53 IST" name="popUpHandling" finished-at="2025-08-06T14:28:54 IST" duration-ms="1110" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- popUpHandling -->
+        <test-method signature="verifyResult1()[pri:5, instance:NewTest@5c90e579]" started-at="2025-08-06T14:28:54 IST" name="verifyResult1" finished-at="2025-08-06T14:28:55 IST" duration-ms="1099" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyResult1 -->
+        <test-method is-config="true" signature="handleErrorPage()[pri:0, instance:NewTest@5c90e579]" started-at="2025-08-06T14:28:55 IST" name="handleErrorPage" finished-at="2025-08-06T14:28:56 IST" duration-ms="1054" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- handleErrorPage -->
+        <test-method is-config="true" signature="popUpHandling()[pri:0, instance:NewTest@5c90e579]" started-at="2025-08-06T14:28:56 IST" name="popUpHandling" finished-at="2025-08-06T14:28:57 IST" duration-ms="1046" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- popUpHandling -->
+        <test-method signature="setMaxPrice()[pri:6, instance:NewTest@5c90e579]" started-at="2025-08-06T14:28:57 IST" name="setMaxPrice" finished-at="2025-08-06T14:28:58 IST" depends-on-methods="NewTest.verifyResult1" duration-ms="728" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setMaxPrice -->
+        <test-method is-config="true" signature="handleErrorPage()[pri:0, instance:NewTest@5c90e579]" started-at="2025-08-06T14:28:58 IST" name="handleErrorPage" finished-at="2025-08-06T14:28:59 IST" duration-ms="1034" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- handleErrorPage -->
+        <test-method is-config="true" signature="popUpHandling()[pri:0, instance:NewTest@5c90e579]" started-at="2025-08-06T14:28:59 IST" name="popUpHandling" finished-at="2025-08-06T14:29:00 IST" duration-ms="1054" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- popUpHandling -->
+        <test-method signature="selectOperatingSystem()[pri:7, instance:NewTest@5c90e579]" started-at="2025-08-06T14:29:00 IST" name="selectOperatingSystem" finished-at="2025-08-06T14:29:07 IST" depends-on-methods="NewTest.verifyResult1" duration-ms="7466" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectOperatingSystem -->
+        <test-method is-config="true" signature="handleErrorPage()[pri:0, instance:NewTest@5c90e579]" started-at="2025-08-06T14:29:07 IST" name="handleErrorPage" finished-at="2025-08-06T14:29:08 IST" duration-ms="1044" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- handleErrorPage -->
+        <test-method is-config="true" signature="popUpHandling()[pri:0, instance:NewTest@5c90e579]" started-at="2025-08-06T14:29:08 IST" name="popUpHandling" finished-at="2025-08-06T14:29:09 IST" duration-ms="1036" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- popUpHandling -->
+        <test-method signature="selectNewestFirst()[pri:8, instance:NewTest@5c90e579]" started-at="2025-08-06T14:29:09 IST" name="selectNewestFirst" finished-at="2025-08-06T14:29:12 IST" depends-on-methods="NewTest.verifyResult1" duration-ms="2370" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectNewestFirst -->
+        <test-method is-config="true" signature="handleErrorPage()[pri:0, instance:NewTest@5c90e579]" started-at="2025-08-06T14:29:12 IST" name="handleErrorPage" finished-at="2025-08-06T14:29:13 IST" duration-ms="1084" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- handleErrorPage -->
+        <test-method is-config="true" signature="popUpHandling()[pri:0, instance:NewTest@5c90e579]" started-at="2025-08-06T14:29:13 IST" name="popUpHandling" finished-at="2025-08-06T14:29:14 IST" duration-ms="1089" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- popUpHandling -->
+        <test-method signature="checkFirstMobile()[pri:9, instance:NewTest@5c90e579]" started-at="2025-08-06T14:29:14 IST" name="checkFirstMobile" finished-at="2025-08-06T14:29:14 IST" depends-on-methods="NewTest.verifyResult1" duration-ms="96" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkFirstMobile -->
+        <test-method is-config="true" signature="handleErrorPage()[pri:0, instance:NewTest@5c90e579]" started-at="2025-08-06T14:29:14 IST" name="handleErrorPage" finished-at="2025-08-06T14:29:15 IST" duration-ms="1042" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- handleErrorPage -->
+        <test-method is-config="true" signature="popUpHandling()[pri:0, instance:NewTest@5c90e579]" started-at="2025-08-06T14:29:15 IST" name="popUpHandling" finished-at="2025-08-06T14:29:16 IST" duration-ms="1072" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- popUpHandling -->
+        <test-method signature="fetchingResult(java.lang.String)[pri:10, instance:NewTest@5c90e579]" started-at="2025-08-06T14:29:16 IST" name="fetchingResult" finished-at="2025-08-06T14:29:17 IST" depends-on-methods="NewTest.verifyResult1" duration-ms="857" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fetchingResult -->
+        <test-method is-config="true" signature="close()[pri:0, instance:NewTest@5c90e579]" started-at="2025-08-06T14:29:17 IST" name="close" finished-at="2025-08-06T14:29:23 IST" duration-ms="6178" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- NewTest -->
+    </test> <!-- EdgeTest -->
+  </suite> <!-- Suite -->
+</testng-results>
